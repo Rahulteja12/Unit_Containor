@@ -1,0 +1,60 @@
+body{
+    text-align: center;
+    margin: 0px;
+    background-color: #FAF9F6;
+}
+#input-div{
+    width: 100%;
+    background-color: rgb(12, 12, 136);
+    height: 250px;
+    margin-bottom: 10px;
+   
+    
+}
+
+
+#headding{
+    color: white;
+    padding-top: 15px;
+    font-size: 30px;
+}
+#input-box{
+    display: block;
+    margin: 20px auto;
+    width: 70px;
+    height: 50px;
+    color: white;
+    background-color: rgb(12, 12, 136);
+    border: 2px solid rgb(83, 83, 218);
+    border-radius: 3px;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: center;
+   
+
+}
+button{
+    width: 70px;
+    height: 25px;
+    border-radius: 2px;
+    border: none;
+}
+#length{
+    
+    height: 100px;
+    margin: 10px;
+    background-color: white;
+    
+}
+#volume{
+ 
+    height: 100px;
+    margin: 10px;
+    background-color: white;
+}
+#mass{
+   
+    height: 100px;
+    margin: 10px;
+    background-color: white;
+}
